@@ -34,9 +34,9 @@
 				"val" : 20
 			},
 			"devour" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "lifeDrain",
-				"val" : 25
+				"val" : 40
 			}
 		},
 		"graphics" : {

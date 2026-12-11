@@ -5,12 +5,20 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.3.0",
+	"version" : "0.3.1",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.3.1" : [
+			"Hero Katsuragi: Silk Bindings also gives melee attacks a 30% chance to bind the target",
+			"Rasetsu: life drain raised from 25% to 40%, and it uses the new BATTLE_EVENT_TRIGGER bonus",
+			"Nue / Black Cloud Nue: damage 30-50 instead of a fixed 40",
+			"Black Cloud Nue: Thunderbolt chance raised from 20% to 40%",
+			"Optional submod \"Kitsunebi spell\" : the fox fires now disappear when the spell ends, keep moving after a recast, and no longer stay in the creature window",
+			"Town screen: Abandoned Temple (T2) and Tahoto (Mage Guild) outlines fixed"
+		],
 		"0.3.0" : [
 			"Updated for VCMI 1.8",
 			"Optional submod \"Echo\" : Hero Hibiki gets a new specialty, Echo: her beneficial spells on one stack also reach the nearest ally at the same level for 1 round",

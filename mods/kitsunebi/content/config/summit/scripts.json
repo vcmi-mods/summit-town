@@ -74,6 +74,10 @@
 				"spellKey" : {
 					"type" : "string"
 				},
+				"castId" : {
+					"type" : "number",
+					"description" : "names the cast; matches the value of the SUMMIT_KITSUNEBI_FIRES marker while its fires burn"
+				},
 				"rawDamage" : {
 					"type" : "number"
 				},

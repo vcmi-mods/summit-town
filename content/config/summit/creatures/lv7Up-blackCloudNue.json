@@ -21,8 +21,8 @@
 		"attack" : 22,
 		"defense" : 22,
 		"damage" : {
-			"min" : 40,
-			"max" : 40
+			"min" : 30,
+			"max" : 50
 		},
 		"speed" : 15,
 		"doubleWide" : true,
@@ -57,7 +57,7 @@
 			"blackCloudThunder" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.thunderbolt",
-				"val" : 20
+				"val" : 40
 			},
 			"thunderStrength" : {
 				"type" : "SPECIFIC_SPELL_POWER",

@@ -2,11 +2,14 @@
 	"name" : "Summit Town: Kitsunebi spell",
 	"description" : "Kitsunebi (fox fire), a level 2 fire spell of the Summit mage guild, for VCMI 1.8. Riko starts with it and gets a new specialty, Fox's Guidance.",
 	"author" : "Tojurou",
-	"version" : "0.1.0",
+	"version" : "0.1.1",
 	"modType" : "Spells",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
+	"bonuses" : [
+		"config/summit/bonuses.json"
+	],
 	"spells" : [
 		"config/summit/spells/kitsunebi.json"
 	],

@@ -88,18 +88,32 @@ function Script:apply(mechanics, server, target)
 		})
 	end
 
+	local lifeTurns = (self.rounds or 3) + 1
+	local castId = server:rngInt(1, 1000000)
+	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() end)) do
+		server:addUnitBonus(battle, u, {
+			type       = "SUMMIT_KITSUNEBI_FIRES",
+			val        = castId,
+			duration   = "N_TURNS",
+			turns      = lifeTurns,
+			hidden     = true,
+			sourceType = "OTHER",
+			stacking   = spell:getJsonKey(),
+		}, false)
+	end
+
 	server:addBattleBonus(battle, {
 		type       = "BATTLE_EVENT_TRIGGER",
 		subtype    = self.wanderScript,
 		val        = 1,
 		duration   = "N_TURNS",
-		turns      = self.rounds or 3,
+		turns      = lifeTurns,
 		hidden     = true,
-		sourceType = "SPELL_EFFECT",
-		sourceID   = spell:getJsonKey(),
-		stacking   = spell:getJsonKey(),
+		sourceType = "OTHER",
+		stacking   = spell:getJsonKey() .. ":" .. castId,
 		addInfo    = {
 			spellKey        = spell:getJsonKey(),
+			castId          = castId,
 			rawDamage       = mechanics:getEffectPower() * (self.damagePerPower or 10) + ((self.damageByLevel or {})[mechanics:getEffectLevel() + 1] or 0),
 			power           = mechanics:getEffectPower(),
 			level           = mechanics:getEffectLevel(),

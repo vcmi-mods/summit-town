@@ -49,7 +49,7 @@
 			"iconLarge" : "summit/iconsBig/tenko.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
-				"walk" : 1,
+				"walk" : 1.2,
 				"attack" : 1,
 				"idle" : 10
 			},

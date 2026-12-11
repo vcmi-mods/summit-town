@@ -23,8 +23,8 @@
 		"attack" : 18,
 		"defense" : 16,
 		"damage" : {
-			"min" : 40,
-			"max" : 40
+			"min" : 30,
+			"max" : 50
 		},
 		"speed" : 12,
 		"doubleWide" : true,

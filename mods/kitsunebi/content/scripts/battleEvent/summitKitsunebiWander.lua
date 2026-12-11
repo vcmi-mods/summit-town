@@ -92,6 +92,24 @@ function Script:onRoundStart(server, battle, unit, other)
 		end
 	end
 
+	local mark = 0
+	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() end)) do
+		local v = u:getBonusesValue({ type = "SUMMIT_KITSUNEBI_FIRES" })
+		if v ~= 0 then
+			mark = v
+			break
+		end
+	end
+	if mark == 0 then
+		for _, o in ipairs(fires) do
+			server:removeObstacle(battle, o)
+		end
+		return
+	end
+	if mark ~= self.castId then
+		return
+	end
+
 	local taken = {}
 	local burnt = {}
 	for _, o in ipairs(fires) do
