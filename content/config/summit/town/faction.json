@@ -7,7 +7,9 @@
 			"130px" : "summit/creature-bg-130px"
 		},
 		"name" : "Summit",
-		"nativeTerrain" : ["grass"],
+		"nativeTerrain" : [
+			"grass"
+		],
 		"town" : {
 			"musicTheme" : [
 				"music/summit/theme"
