@@ -1,0 +1,13 @@
+{
+	"summitTatarime" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/summitTatarime",
+		"patches" : [],
+		"priority" : 50,
+		"description" : "{Tatarime}\nWhen attacked, in melee or at range, has a ${val}% chance to cast Basic Curse on the attacker, even if the whole stack is killed.",
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		}
+	}
+}

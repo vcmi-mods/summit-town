@@ -1,12 +1,15 @@
 {
 	"name" : "Summit Town: Echo",
-	"description" : "Hibiki's new specialty Echo: her beneficial spells on one stack also reach the nearest ally at the same level for 1 round.",
+	"description" : "Hibiki's new specialty Echo: her single-target spells echo one mastery level lower, beneficial spells to the nearest ally and harmful non-damaging spells to an enemy next to the target. Her mass spells last 1 round longer.",
 	"author" : "Tojurou",
-	"version" : "0.1.0",
+	"version" : "0.2.0",
 	"modType" : "Heroes",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
+	"bonuses" : [
+		"config/summit/bonuses.json"
+	],
 	"heroes" : [
 		"config/summit/heroes/1_hibiki.json"
 	],

@@ -7,6 +7,7 @@
 			"130px" : "summit/creature-bg-130px"
 		},
 		"name" : "Summit",
+		"description" : "On the Summit, a sacred mountain in autumn, the yokai of Japanese folklore gather around old shrines and temples. Stone lion dogs guard the shrine gates, cat yokai haunt the abandoned temple, shrine maidens throw ofuda talismans, crow tengu swoop from the cedars, fox shamans cast fox-fire, oni wield iron clubs, and the nue rides the black thunderclouds. When the autumn mists roll down the slopes, Taisho warlords and Shugenja mountain ascetics lead them down to war.",
 		"nativeTerrain" : [
 			"grass"
 		],

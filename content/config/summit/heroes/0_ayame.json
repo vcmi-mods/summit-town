@@ -6,9 +6,9 @@
 			"name" : "Ayame",
 			"biography" : "Ayame was born a princess of a great northern clan and married into the lords of a mountain castle. When her husband and son died, she ruled the castle herself, and when her own ambitious nephew marched on it she refused to open the gates to kin who came as conquerors. Defeated at last, she would not live under his roof and left to wander the northern mountains. The guardian lion dogs of the Summit's shrines followed her as if she were their keeper, and she has led them in battle ever since.",
 			"specialty" : {
-				"description" : "Increases the Speed of any Lion Dogs or Komainu by 1 and their Attack and Defense skills by 10% for every level (rounded up).",
-				"tooltip" : "Creature Bonus: Lion Dogs",
-				"name" : "Lion Dogs"
+				"description" : "The whole army is immune to mind spells. Lion Dogs and Komainu also get +10% Defense for every level (rounded up), take 30% less damage from ranged attacks, and have a 20% chance to resist any spell.",
+				"tooltip" : "Unique Bonus: Unopened Gate",
+				"name" : "Unopened Gate"
 			}
 		},
 		"images" : {
@@ -48,8 +48,68 @@
 			}
 		],
 		"specialty" : {
-			"creature" : "lionDog",
-			"stepSize" : 10
+			"bonuses" : {
+				"magicResistance" : {
+					"type" : "MAGIC_RESISTANCE",
+					"val" : 20,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lionDog",
+							"includeUpgrades" : true
+						}
+					]
+				},
+				"defenseLionDog" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lionDog",
+							"includeUpgrades" : false
+						}
+					],
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 10,
+						"stepSize" : 1
+					}
+				},
+				"defenseKomainu" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "primarySkill.defence",
+					"val" : 0,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "komainu",
+							"includeUpgrades" : false
+						}
+					],
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 12,
+						"stepSize" : 1
+					}
+				},
+				"rangedReduction" : {
+					"type" : "GENERAL_DAMAGE_REDUCTION",
+					"subtype" : "damageTypeRanged",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lionDog",
+							"includeUpgrades" : true
+						}
+					]
+				},
+				"mindImmunity" : {
+					"type" : "MIND_IMMUNITY"
+				}
+			}
 		}
 	}
 }

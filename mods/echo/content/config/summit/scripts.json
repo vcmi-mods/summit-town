@@ -7,16 +7,19 @@
 		"description" : "",
 		"schema" : {
 			"properties" : {
-				"level" : {
-					"type" : "number",
-					"description" : "mastery level of the echoed spell (0 none, 1 basic, 2 advanced, 3 expert)"
-				},
-				"duration" : {
-					"type" : "number",
-					"description" : "rounds the echoed spell lasts"
+				"foe" : {
+					"type" : "boolean",
+					"description" : "true on the enemy stacks: echoes harmful spells to an adjacent enemy instead of beneficial spells to the nearest ally"
 				}
 			},
 			"additionalProperties" : false
+		}
+	},
+	"core:timed" : {
+		"patches" : {
+			"appendItems" : [
+				"patches/summitHibikiEchoMass"
+			]
 		}
 	}
 }

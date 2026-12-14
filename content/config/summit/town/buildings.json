@@ -244,7 +244,7 @@
 					"id" : 17
 				},
 				"special2" : {
-					"description" : "At the Yamabushi Lodge, heroes can learn Pathfinding, Scouting, Air Magic and Mysticism for a fee.",
+					"description" : "At the Yamabushi Lodge, heroes can learn Pathfinding, Scouting, Earth Magic and Mysticism for a fee.",
 					"name" : "Yamabushi Lodge",
 					"cost" : {
 						"wood" : 10,
@@ -269,7 +269,7 @@
 					"marketOffer" : [
 						"pathfinding",
 						"scouting",
-						"airMagic",
+						"earthMagic",
 						"mysticism"
 					],
 					"id" : 21
@@ -513,7 +513,7 @@
 					"name" : "{Cliffside Monastery}",
 					"cost" : {
 						"gold" : 3000,
-						"wood" : 10
+						"wood" : 5
 					},
 					"id" : 40,
 					"requires" : [
@@ -525,7 +525,6 @@
 					"description" : "Thousand Torii Path allows you to recruit Tenko.",
 					"name" : "{Thousand Torii Path}",
 					"cost" : {
-						"wood" : 5,
 						"gold" : 3000,
 						"ore" : 5,
 						"gems" : 5

@@ -69,7 +69,7 @@
 		"power" : 10,
 		"defaultGainChance" : 0,
 		"gainChance" : {
-			"summit-town:summit" : 30
+			"summit-town:summit" : 80
 		},
 		"sounds" : {
 			"cast" : ""
@@ -94,6 +94,7 @@
 					"fires" : {
 						"type" : "summitKitsunebiFires",
 						"patchCount" : 3,
+						"maxFires" : 10,
 						"rounds" : 3,
 						"steps" : 3,
 						"keepTurns" : 2,
@@ -116,15 +117,15 @@
 			},
 			"none" : {
 				"cost" : 10,
-				"description" : "{Kitsunebi}\n\nRandomly places three will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 10) damage, then goes out. Cannot be cast while the fires still burn."
+				"description" : "{Kitsunebi}\n\nRandomly places three will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 10) damage, then goes out. At most 10 fires can burn at once."
 			},
 			"basic" : {
 				"cost" : 10,
-				"description" : "{Basic Kitsunebi}\n\nRandomly places three will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 10) damage, then goes out. Cannot be cast while the fires still burn."
+				"description" : "{Basic Kitsunebi}\n\nRandomly places three will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 10) damage, then goes out. At most 10 fires can burn at once."
 			},
 			"advanced" : {
 				"cost" : 8,
-				"description" : "{Advanced Kitsunebi}\n\nRandomly places four will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 20) damage, then goes out. Cannot be cast while the fires still burn.",
+				"description" : "{Advanced Kitsunebi}\n\nRandomly places four will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 20) damage, then goes out. At most 10 fires can burn at once.",
 				"battleEffects" : {
 					"fires" : {
 						"patchCount" : 4
@@ -133,7 +134,7 @@
 			},
 			"expert" : {
 				"cost" : 8,
-				"description" : "{Expert Kitsunebi}\n\nRandomly places five will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 30) damage, then goes out. Cannot be cast while the fires still burn.",
+				"description" : "{Expert Kitsunebi}\n\nRandomly places five will-o'-the-wisp fox fires on the battlefield, visible to both sides. For three rounds the fires drift about and leap onto enemy units that come near. A fire burns the first unit it touches for (Power x 10 + 30) damage, then goes out. At most 10 fires can burn at once.",
 				"battleEffects" : {
 					"fires" : {
 						"patchCount" : 5

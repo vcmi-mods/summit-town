@@ -12,6 +12,10 @@
 					"type" : "number",
 					"description" : "how many fox fires are placed"
 				},
+				"maxFires" : {
+					"type" : "number",
+					"description" : "most fox fires of this spell that can burn at once; a cast places only as many as there is room for"
+				},
 				"rounds" : {
 					"type" : "number",
 					"description" : "how many rounds the fires keep drifting"

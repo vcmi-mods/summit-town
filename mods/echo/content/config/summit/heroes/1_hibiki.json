@@ -4,7 +4,7 @@
 			"specialty" : {
 				"name" : "Echo",
 				"tooltip" : "Echo",
-				"description" : "When Hibiki casts a beneficial spell on one of her stacks, its echo also casts the spell on the nearest allied stack, at the same level, for 1 round."
+				"description" : "When Hibiki casts a spell on a single stack, it echoes one mastery level lower and for as long as the original: a beneficial spell also reaches the nearest allied stack, and a harmful spell that deals no damage also reaches one enemy stack next to the target (not Hypnotize or Berserk). Her mass spells last 1 round longer."
 			}
 		},
 		"images" : {
@@ -16,10 +16,25 @@
 				"resoundingBlessing" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "summitHibikiEcho",
+					"val" : 1
+				},
+				"resoundingCurse" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "summitHibikiEcho",
 					"val" : 1,
 					"addInfo" : {
-						"duration" : 1
-					}
+						"foe" : true
+					},
+					"propagator" : "BATTLE_WIDE",
+					"propagationUpdater" : "BONUS_OWNER_UPDATER",
+					"limiters" : [
+						"OPPOSITE_SIDE"
+					],
+					"hidden" : true
+				},
+				"resoundingMass" : {
+					"type" : "SUMMIT_HIBIKI_ECHO",
+					"val" : 1
 				}
 			}
 		}

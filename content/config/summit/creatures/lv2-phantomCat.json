@@ -28,14 +28,11 @@
 		},
 		"speed" : 6,
 		"abilities" : {
-			"curses" : {
-				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "spell.curse",
-				"val" : 20,
-				"addInfo" : [
-					1,
-					0
-				]
+			"tatarime" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "summitTatarime",
+				"val" : 50,
+				"icon" : "summit/abilities/tatarime.png"
 			}
 		},
 		"graphics" : {

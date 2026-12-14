@@ -5,12 +5,21 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.3.1",
+	"version" : "0.3.2",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.3.2" : [
+			"Phantom Cat / Nekomata: new ability Tatarime: 50% chance to curse the attacker, even when killed",
+			"Hero Ayame: new specialty Unopened Gate: defensive bonuses for Lion Dogs and Komainu, and mind spell immunity for the army",
+			"Upgraded T4 and T5 dwellings cost less wood",
+			"Yamabushi Lodge teaches Earth Magic instead of Air Magic",
+			"Small hero portraits framed like the Core heroes",
+			"Kitsunebi submod: can be recast while fires burn (max 10), more common in the Mage Guild",
+			"Echo submod: Hibiki's spells echo to a nearby unit one level lower; her mass spells last 1 round longer"
+		],
 		"0.3.1" : [
 			"Hero Katsuragi: Silk Bindings also gives melee attacks a 30% chance to bind the target",
 			"Rasetsu: life drain raised from 25% to 40%, and it uses the new BATTLE_EVENT_TRIGGER bonus",
@@ -105,5 +114,11 @@
 	],
 	"spells" : [
 		"config/summit/spells/moat.json"
+	],
+	"scripts" : [
+		"config/summit/scripts.json"
+	],
+	"translations" : [
+		"config/summit/translations/english.json"
 	]
 }

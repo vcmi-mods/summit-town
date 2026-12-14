@@ -2,19 +2,22 @@ local Base = require("core:battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
-local NOT_ECHOED = { "resurrection", "animateDead", "sacrifice", "clone", "teleport" }
-
-local function isEchoed(spell)
-	if spell == nil or not spell:isPositive() then return false end
-	local key = spell:getJsonKey()
-	for _, name in ipairs(NOT_ECHOED) do
-		if key == name or key == "core:" .. name then return false end
-	end
-	return true
-end
+local NOT_ECHOED = { "resurrection", "animateDead", "sacrifice", "clone", "teleport", "hypnotize", "berserk" }
 
 local ECHO_ANIMATION = "summit/spells/hibiki_echo"
 local ECHO_OPACITY = 0.75
+
+local function keyIs(key, name)
+	return key == name or key == "core:" .. name
+end
+
+local function excluded(spell)
+	local key = spell:getJsonKey()
+	for _, name in ipairs(NOT_ECHOED) do
+		if keyIs(key, name) then return true end
+	end
+	return false
+end
 
 local function casterLevel(unit, spell)
 	local schools = spell:getSchools()
@@ -56,32 +59,97 @@ local function unitsDistance(a, b)
 	return best
 end
 
+local function remainingTurns(unit, spell)
+	local key = spell:getJsonKey()
+	local turns = nil
+	local effects = unit:getBonuses({ sourceType = ENUM.BonusSource.spellEffect })
+	for i = 1, effects:size() do
+		local b = effects:getBonus(i)
+		local source = LIBRARY:getSpellByName(b:getSourceID())
+		if source ~= nil and source:getJsonKey() == key then
+			turns = math.max(turns or 0, b:getTurnsRemain() or 0)
+		end
+	end
+	return turns
+end
+
+local function candidates(battle, unit, side, adjacentOnly)
+	local list = {}
+	local best = nil
+	for _, u in ipairs(battle:getUnitsIf(function(u)
+		return u:isAlive() and u:unitID() ~= unit:unitID() and u:getSide() == side
+			and not u:isTurret() and u:isValidTarget(false)
+	end)) do
+		local d = unitsDistance(unit, u)
+		if adjacentOnly then
+			if d == 1 then list[#list + 1] = u end
+		elseif best == nil or d < best then
+			best = d
+			list = { u }
+		elseif d == best then
+			list[#list + 1] = u
+		end
+	end
+	return list
+end
+
+local function echoCaster(battle, unit)
+	local fallback = nil
+	for _, u in ipairs(battle:getUnitsIf(function(u)
+		return u:isAlive() and battle:isHostile(unit, u)
+	end)) do
+		if not u:isTurret() then return u end
+		fallback = fallback or u
+	end
+	return fallback
+end
+
+local function resists(server, target)
+	local chance = target:getBonusesValue({ type = "MAGIC_RESISTANCE" })
+	if chance <= 0 then return false end
+	return server:rngInt(1, 100) <= chance
+end
+
+local function echo(server, battle, caster, spell, target, level, duration)
+	server:showBattleAnimation(battle, { { unit = target, hex = target:getPosition() } }, ECHO_ANIMATION, "", ECHO_OPACITY, true)
+	server:applySpellEffects(battle, caster, spell, { target }, level, duration, false)
+end
+
+function Script:echoAlly(server, battle, unit, spell)
+	if not spell:isPositive() then return end
+	local allies = candidates(battle, unit, unit:getSide(), false)
+	if #allies == 0 then return end
+	local target = allies[server:rngInt(1, #allies)]
+	local level = math.max(casterLevel(unit, spell) - 1, 0)
+	local duration = remainingTurns(unit, spell) or 1
+	echo(server, battle, unit, spell, target, level, math.max(duration, 1))
+end
+
+function Script:echoFoe(server, battle, unit, spell)
+	if not spell:isNegative() or spell:isDamage() then return end
+	local duration = remainingTurns(unit, spell)
+	if duration == nil or duration <= 0 then return end
+	local caster = echoCaster(battle, unit)
+	if caster == nil then return end
+	local foes = candidates(battle, unit, unit:getSide(), true)
+	if #foes == 0 then return end
+	local target = foes[server:rngInt(1, #foes)]
+	if resists(server, target) then return end
+	local level = math.max(casterLevel(caster, spell) - 1, 0)
+	echo(server, battle, caster, spell, target, level, duration)
+end
+
 function Script:onSpellHit(server, battle, unit, other, payload)
 	if other ~= nil then return end
 	if not unit:isAlive() then return end
 	if #(payload.targets or {}) ~= 1 then return end
 	local spell = payload.spell
-	if not isEchoed(spell) then return end
-
-	local allies = {}
-	local best = nil
-	for _, u in ipairs(battle:getUnitsIf(function(u)
-		return u:isAlive() and u:unitID() ~= unit:unitID() and not battle:isHostile(unit, u)
-			and not u:isTurret() and u:isValidTarget(false)
-	end)) do
-		local d = unitsDistance(unit, u)
-		if best == nil or d < best then
-			best = d
-			allies = { u }
-		elseif d == best then
-			allies[#allies + 1] = u
-		end
+	if spell == nil or excluded(spell) then return end
+	if self.foe then
+		self:echoFoe(server, battle, unit, spell)
+	else
+		self:echoAlly(server, battle, unit, spell)
 	end
-	if #allies == 0 then return end
-
-	local target = allies[server:rngInt(1, #allies)]
-	server:showBattleAnimation(battle, { { unit = target, hex = target:getPosition() } }, ECHO_ANIMATION, "", ECHO_OPACITY, true)
-	server:applySpellEffects(battle, unit, spell, { target }, casterLevel(unit, spell), self.duration or 1, false)
 end
 
 return Script
