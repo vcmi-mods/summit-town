@@ -1,0 +1,11 @@
+{
+	"hero.summit-town.1_riko.specialty.name" : "狐の導き",
+	"hero.summit-town.1_riko.specialty.description" : "璃狐が「狐火」を唱えると、狐火が1つ多く現れ、どの狐火も毎ラウンド1ヘクス多く漂う。",
+	"hero.summit-town.1_riko.specialty.tooltip" : "固有ボーナス：　狐の導き",
+	"spell.summit-town.kitsunebi.summitKitsunebiTrigger.name" : "狐火",
+	"spell.summit-town.kitsunebi.summitKitsunebi.name" : "狐火",
+	"spell.summit-town.kitsunebi.summitKitsunebi.description.none" : "{「狐火」}\n\n戦場のランダムな場所に、両軍から見える狐火を3つ置く。狐火は3ラウンドの間あたりを漂い、近づいた敵部隊に飛びかかる。狐火は最初に触れた部隊を（魔力×10＋10）ポイントのダメージで焼いて消える。同時に燃える狐火は最大10個まで。",
+	"spell.summit-town.kitsunebi.summitKitsunebi.description.basic" : "{「狐火」修得者レベル}\n\n戦場のランダムな場所に、両軍から見える狐火を3つ置く。狐火は3ラウンドの間あたりを漂い、近づいた敵部隊に飛びかかる。狐火は最初に触れた部隊を（魔力×10＋10）ポイントのダメージで焼いて消える。同時に燃える狐火は最大10個まで。",
+	"spell.summit-town.kitsunebi.summitKitsunebi.description.advanced" : "{「狐火」熟練者レベル}\n\n戦場のランダムな場所に、両軍から見える狐火を4つ置く。狐火は3ラウンドの間あたりを漂い、近づいた敵部隊に飛びかかる。狐火は最初に触れた部隊を（魔力×10＋20）ポイントのダメージで焼いて消える。同時に燃える狐火は最大10個まで。",
+	"spell.summit-town.kitsunebi.summitKitsunebi.description.expert" : "{「狐火」達人レベル}\n\n戦場のランダムな場所に、両軍から見える狐火を5つ置く。狐火は3ラウンドの間あたりを漂い、近づいた敵部隊に飛びかかる。狐火は最初に触れた部隊を（魔力×10＋30）ポイントのダメージで焼いて消える。同時に燃える狐火は最大10個まで。"
+}

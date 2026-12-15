@@ -5,12 +5,15 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.3.2",
+	"version" : "0.3.3",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.3.3" : [
+			"Japanese translation"
+		],
 		"0.3.2" : [
 			"Phantom Cat / Nekomata: new ability Tatarime: 50% chance to curse the attacker, even when killed",
 			"Hero Ayame: new specialty Unopened Gate: defensive bonuses for Lion Dogs and Komainu, and mind spell immunity for the army",
@@ -120,5 +123,12 @@
 	],
 	"translations" : [
 		"config/summit/translations/english.json"
-	]
+	],
+	"japanese" : {
+		"name" : "霊峰",
+		"description" : "秋の霊峰を舞台にした、日本の妖怪の街。石の獅子が社の門を守り、化け猫が廃寺に棲み、巫女が護符を投げ、烏天狗が杉の森から舞い降り、白狐が狐火を放ち、鬼が金棒を振るい、鵺が黒雲に乗って現れる。英雄は大将（力）と修験者（魔法）。ベータ版。",
+		"translations" : [
+			"config/summit/translations/japanese.json"
+		]
+	}
 }

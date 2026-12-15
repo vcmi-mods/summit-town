@@ -34,7 +34,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 **EN:** Tane was the daughter of a great warrior house and the wife of a castle lord, but she was never content to wait behind the walls. She raised a company of two hundred musketeers, armed and drilled them herself, and led them into battle in white armor with her own banner. When her husband's army was hard pressed, her volleys broke the enemy charge, and the men who had laughed at her company never laughed again. The yokai of the Summit, who respect anyone who can make that much noise, now let her command their shooters.
 
-**JA:** たねは名高い武家の娘であり城主の妻であったが、城の奥で待っているだけの女ではなかった。二百人の鉄砲隊を自ら組織して武器を持たせ、鍛え上げ、白い鎧に身を包み、自らの旗を掲げて戦場へ率いた。夫の軍勢が押し込まれたとき、彼女の一斉射撃が敵の突撃を打ち砕き、彼女の隊を笑っていた男たちは二度と笑わなかった。これほどの轟音を立てられる者には一目置く山の妖怪たちは、今では彼女に射手たちの指揮を任せている。
+**JA:** たねは名高い武家の娘であり、城主の妻でもあったが、城の奥で待っているだけの女ではなかった。二百人の鉄砲隊を自ら組織して武器を持たせ、鍛え上げ、白い鎧に身を包み、自らの旗を掲げて戦場へ率いた。夫の軍勢が押し込まれたときは、彼女の一斉射撃が敵の突撃を打ち砕いた。彼女の隊を笑っていた男たちは二度と笑わなかった。これほどの轟音を立てられる者には山の妖怪たちも一目置き、今では彼女に射手たちの指揮を任せている。
 
 ### Tsunehira — a lord of the golden north (inspired by Fujiwara no Hidehira)
 
@@ -58,7 +58,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 **EN:** Ibaraki is the oni who once haunted the ruined Rashomon gate, feared by every warrior of the old capital. When a famous swordsman cut off her arm, she returned in disguise, snatched it back and fled laughing into the mountains. Now she leads the oni of the Summit as a general, preferring a straight charge and a broken shield wall to any clever plan. Her troops follow her because she always strikes first and hardest.
 
-**JA:** 茨木はかつて荒れ果てた羅生門に棲み、都のあらゆる武者に恐れられた鬼である。名高い剣士に腕を斬り落とされると、姿を変えて戻り、腕を奪い返して笑いながら山へ逃げ去った。今は山の鬼たちを率いる将として、小賢しい策よりもまっすぐな突撃と打ち砕いた盾の壁を好む。兵が彼女に従うのは、彼女がいつも誰よりも先に、誰よりも激しく打ちかかるからだ。
+**JA:** 茨木はかつて荒れ果てた羅生門に棲み、都のあらゆる武者に恐れられた鬼である。名高い剣士に腕を斬り落とされると、姿を変えて戻り、腕を奪い返して笑いながら山へ逃げ去った。今は山の鬼たちを率いる将として、小賢しい策よりも、正面からの突撃で敵の守りを打ち砕くことを好む。兵が彼女に従うのは、彼女がいつも誰よりも先に、誰よりも激しく果敢に打ちかかるからだ。
 
 ### Okuri — Okuri-inu
 
@@ -66,7 +66,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 **EN:** Okuri is an Okuri-inu, one of the great white wolves that follow travellers along the mountain roads at night. Those who walk steadily are escorted safely to the next village; those who stumble are never seen again. She knows every pass, ford and hidden trail of the Summit, and armies that follow her reach the battlefield before the enemy has finished breaking camp. The Lion Dogs of the shrine treat her as an elder sister.
 
-**JA:** お繰は送り犬、夜の山道で旅人の後をついて歩く大きな白狼の一族である。しっかりと歩く者は次の村まで無事に送り届けられ、つまずいた者は二度と姿を見せない。彼女は山のあらゆる峠と浅瀬と隠れ道を知り尽くしており、彼女に従う軍勢は、敵が陣を払い終える前に戦場へ着く。社の狛犬たちは彼女を姉のように慕っている。
+**JA:** お繰は送り犬の妖怪である。大きな白狼の一族で、夜の山道で旅人の後をついて歩く。しっかりと歩く者は次の村まで無事に送り届けられ、つまずいた者は二度と姿を見せない。彼女は山のあらゆる峠や浅瀬、隠れ道を知り尽くしており、彼女に従う軍勢は、敵が陣を払い終える前に戦場へ着く。社の狛犬たちは彼女を姉のように慕っている。
 
 ### Otama — a nekomata
 
@@ -108,7 +108,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 **EN:** Kokuri is an old fox who has lived so long that his fur has turned white and his tails have stopped counting themselves. He serves the Inari shrine as a healer and diviner, reading the future in the flicker of fox-fire and the tracks of the rice harvest. The younger fox shamans revere him as a grandfather and come to him to learn the deeper spells. In battle he guides their aim, and their arrows of fox-fire rarely miss.
 
-**JA:** 狐狗狸は、毛が白くなり、尾の数を自分でも数えなくなるほど長く生きた老狐である。稲荷の社に仕える癒し手であり占い師で、狐火のゆらめきと稲の実りの跡から未来を読む。若い狐の巫術師たちは彼を祖父のように敬い、より深い術を学びに彼のもとを訪れる。戦では彼らの狙いを導き、その狐火の矢はめったに外れることがない。
+**JA:** 狐狗狸は、毛が白くなり、尾の数を自分でも数えなくなるほど長く生きた老狐である。稲荷の社に仕える癒し手であり占い師で、狐火のゆらめきと稲の実りの跡から未来を読む。若い白狐たちは彼を祖父のように敬い、より深い術を学びに彼のもとを訪れる。戦では彼らの狙いを導き、その狐火の矢はめったに外れることがない。
 
 ### Kuroha — a karasu tengu
 
@@ -140,7 +140,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 **EN:** Sayuki is a yama-onna, a woman of the deep mountains whose pale skin is as cold and hard as the cliffs she lives among. Hunters who meet her on the high ridges speak of eyes that glow like moonlit ice and a voice like wind in a rock crevice. She shares her stony endurance with those she protects, hardening their flesh against blade and arrow. She has no patience for the lowlands and comes down only when the mountain itself is threatened.
 
-**JA:** 沙雪は山女、深い山に住む女で、その白い肌は彼女が棲む断崖のように冷たく硬い。高い尾根で彼女に出会った猟師たちは、月夜の氷のように光る目と、岩の割れ目を吹く風のような声のことを語る。彼女は守る者たちに自らの岩のような強さを分け与え、刃や矢に負けぬよう肉体を硬くする。里には興味がなく、山そのものが脅かされたときにだけ降りてくる。
+**JA:** 沙雪は山女である。深い山に住む女で、その白い肌は彼女が棲む断崖のように冷たく硬い。高い尾根で彼女に出会った猟師たちは、月夜の氷のように光る目と、岩の割れ目を吹く風のような声のことを語る。彼女は守る者たちに自身の岩のような強さを分け与え、刃や矢に負けぬよう肉体を硬くする。里には興味がなく、山そのものが脅かされたときにだけ降りてくる。
 
 ### Shippou-Gyoja — a wandering illusionist (inspired by Kashin Koji)
 
@@ -148,4 +148,4 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 **EN:** Shippou-Gyoja is a wandering illusionist who once showed a painting of hell so real that a warlord's guards fainted. When that warlord demanded the painting, the image faded from the scroll; when the next ruler tried to execute him, he turned into a rat and was carried off by a kite. No one knows his true age or where he sleeps. In battle he fills the minds of enemy soldiers with visions so vivid that they turn their weapons on their own comrades, and he finds this very funny.
 
-**JA:** 七宝行者はさすらいの幻術師で、かつて見せた地獄絵図があまりに真に迫り、大名の護衛が気を失ったという。その大名が絵を差し出せと命じると、絵は巻物から消え失せた。次の天下人が処刑しようとしたときには、鼠に化けて鳶にさらわれていった。彼の本当の年齢も、どこで眠るのかも誰も知らない。戦では敵兵の心にあまりに鮮やかな幻を見せ、彼らに味方へ刃を向けさせる。そして彼はそれをたいそう面白がっている。
+**JA:** 七宝行者はさすらいの幻術師である。かつて見せた地獄絵図があまりに真に迫り、大名の護衛が気を失ったという。その大名が絵を差し出せと命じると、絵は巻物から消え失せた。次の天下人が処刑しようとしたときには、鼠に化けて鳶にさらわれていった。本当の年齢も、何処で床に就くのかも誰も知らない。戦では敵兵の心に鮮やかな幻を見せ、味方へ刃を向けさせる。そして彼はそれをたいそう面白がっている。

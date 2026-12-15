@@ -2,7 +2,7 @@
 	"name" : "Summit Town: Echo",
 	"description" : "Hibiki's new specialty Echo: her single-target spells echo one mastery level lower, beneficial spells to the nearest ally and harmful non-damaging spells to an enemy next to the target. Her mass spells last 1 round longer.",
 	"author" : "Tojurou",
-	"version" : "0.2.0",
+	"version" : "0.2.1",
 	"modType" : "Heroes",
 	"compatibility" : {
 		"min" : "1.8.0"
@@ -15,5 +15,12 @@
 	],
 	"scripts" : [
 		"config/summit/scripts.json"
-	]
+	],
+	"japanese" : {
+		"name" : "霊峰：こだま",
+		"description" : "響の新しい特技「こだま」：1つの部隊にかけた呪文が、熟練度を1段階下げてこだまする。有益な呪文は最も近い味方に、ダメージを与えない有害な呪文は目標に隣接する敵に届く。響の全体呪文は持続時間が1ラウンド延びる。",
+		"translations" : [
+			"config/summit/translations/japanese.json"
+		]
+	}
 }

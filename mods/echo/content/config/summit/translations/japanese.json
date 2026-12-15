@@ -1,0 +1,5 @@
+{
+	"hero.summit-town.1_hibiki.specialty.name" : "こだま",
+	"hero.summit-town.1_hibiki.specialty.description" : "響が1つの部隊に呪文をかけると、その呪文が1段階低い熟練度で、元と同じ時間だけこだまする。有益な呪文は最も近い味方の部隊にも、ダメージを与えない有害な呪文は目標に隣接する敵部隊1つにもかかる（「コントロール」と「ベルセルク」を除く）。また、響の全体呪文は持続時間が1ラウンド延びる。",
+	"hero.summit-town.1_hibiki.specialty.tooltip" : "固有ボーナス：　こだま"
+}
