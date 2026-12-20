@@ -4,11 +4,11 @@
 		"female" : false,
 		"texts" : {
 			"name" : "Nagahide",
-			"biography" : "Nagahide rose from an unknown retainer to the master of a province through cunning, poison and betrayal, and was accused of every crime from murdering a shogun to burning the Great Buddha's hall. He was also a man of refined taste, a master of the tea ceremony who prized his kettle Hiragumo above his own life. When his last castle was surrounded, he packed the kettle with gunpowder rather than hand it over, and vanished in the blast. Some say he simply walked out of the smoke and up the mountain, still laughing, to build new engines of war for the yokai.",
+			"biography" : "Nagahide rose from an unknown retainer to the master of a province through cunning, poison and betrayal, and was accused of every crime from murdering a shogun to burning the Great Buddha's hall. He was also a man of refined taste, a master of the tea ceremony who prized his finest tea kettle above his own life. When his last castle was surrounded, he packed the kettle with gunpowder rather than hand it over, and vanished in the blast. Some say he simply walked out of the smoke and up the mountain, still laughing, to build new engines of war for the yokai.",
 			"specialty" : {
-				"name" : "Ballista",
-				"tooltip" : "Artillery Bonus: Ballista",
-				"description" : "Increases the Attack and Defense skills of any Ballista by 30% for every 5 levels (rounded up)."
+				"name" : "Kettle Bomb",
+				"tooltip" : "Unique Bonus: Kettle Bomb",
+				"description" : "Increases the Attack and Defense skills of any Ballista by 30% for every 5 levels (rounded up). Its bolts explode on impact: units next to the target, allies included, take 50% of the damage."
 			}
 		},
 		"images" : {
@@ -50,7 +50,31 @@
 		"specialty" : {
 			"creature" : "ballista",
 			"creatureLevel" : 5,
-			"stepSize" : 30
+			"stepSize" : 30,
+			"bonuses" : {
+				"kettleBomb" : {
+					"type" : "SPELL_LIKE_ATTACK",
+					"subtype" : "summitKettleBomb",
+					"icon" : "summit/abilities/kettleBomb.png",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "ballista"
+						}
+					]
+				},
+				"kettleBombTrigger" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "summitKettleBomb",
+					"icon" : "summit/abilities/kettleBomb.png",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "ballista"
+						}
+					]
+				}
+			}
 		}
 	}
 }

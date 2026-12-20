@@ -36,10 +36,18 @@
 			"lookout" : {
 				"type" : "SIGHT_RADIUS",
 				"val" : 1,
-				"propagator" : "HERO"
+				"propagator" : "HERO",
+				"description" : "{Lookout}\nThe hero sees 1 tile farther on the adventure map",
+				"icon" : "summit/abilities/lookout.png"
 			},
 			"strikeAndReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"
+			},
+			"mountainGale" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "summitMountainGale",
+				"val" : 20,
+				"icon" : "summit/abilities/mountainGale.png"
 			}
 		},
 		"graphics" : {

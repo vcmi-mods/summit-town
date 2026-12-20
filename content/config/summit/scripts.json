@@ -4,10 +4,39 @@
 		"script" : "battleEvent/summitTatarime",
 		"patches" : [],
 		"priority" : 50,
-		"description" : "{Tatarime}\nWhen attacked, in melee or at range, has a ${val}% chance to cast Basic Curse on the attacker, even if the whole stack is killed.",
+		"description" : "{Tatarime}\nWhen attacked, has a ${val}% chance to Curse the attacker, even if the whole stack is killed.",
 		"schema" : {
 			"properties" : {},
 			"additionalProperties" : false
+		}
+	},
+	"summitMountainGale" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/summitMountainGale",
+		"patches" : [],
+		"priority" : 50,
+		"description" : "{Mountain Gale}\n${val}% chance to blow the melee target 1 hex away; no retaliation. Not 2-hex or level 7.",
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		}
+	},
+	"summitKettleBomb" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/summitKettleBomb",
+		"patches" : [],
+		"priority" : 50,
+		"description" : "{Kettle Bomb}\nThe bolt explodes: units next to the target, allies included, take 50% of the damage.",
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		}
+	},
+	"core:damageCalculator" : {
+		"patches" : {
+			"appendItems" : [
+				"damage/summitKettleBomb"
+			]
 		}
 	}
 }

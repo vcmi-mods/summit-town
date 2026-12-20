@@ -37,6 +37,12 @@
 				"type" : "KING",
 				"val" : 0
 			},
+			"smokeBody" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 25,
+				"description" : "{Smoke Body}\nTakes 25% less melee damage"
+			},
 			"diseaseCry" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.disease",
@@ -44,16 +50,6 @@
 				"addInfo" : [
 					1,
 					0
-				]
-			},
-			"omenCry" : {
-				"type" : "MORALE",
-				"val" : -1,
-				"stacking" : "Nue Cry",
-				"propagator" : "BATTLE_WIDE",
-				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [
-					"OPPOSITE_SIDE"
 				]
 			}
 		},

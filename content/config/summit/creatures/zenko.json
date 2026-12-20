@@ -45,10 +45,10 @@
 			}
 		},
 		"graphics" : {
-			"animation" : "summit/battle/CTENKO.def",
-			"map" : "summit/map/tenko.def",
-			"iconSmall" : "summit/iconsSmall/tenko.png",
-			"iconLarge" : "summit/iconsBig/tenko.png",
+			"animation" : "summit/battle/CZENKO.def",
+			"map" : "summit/map/zenko.def",
+			"iconSmall" : "summit/iconsSmall/zenko.png",
+			"iconLarge" : "summit/iconsBig/zenko.png",
 			"timeBetweenFidgets" : 1,
 			"animationTime" : {
 				"walk" : 1.2,

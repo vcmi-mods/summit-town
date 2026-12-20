@@ -15,6 +15,21 @@ local function resists(server, target)
 	return server:rngInt(1, 100) <= chance
 end
 
+local function curseState(target, key)
+	local effects = target:getBonuses({ sourceType = ENUM.BonusSource.spellEffect })
+	local count, turns = 0, 0
+	for i = 1, effects:size() do
+		local b = effects:getBonus(i)
+		local source = LIBRARY:getSpellByName(b:getSourceID())
+		if source ~= nil and source:getJsonKey() == key then
+			count = count + 1
+			local t = b:getTurnsRemain()
+			if t > turns then turns = t end
+		end
+	end
+	return count, turns
+end
+
 function Script:onAfterAttacked(server, battle, unit, other, payload)
 	if unit:isClone() then return end
 	if not other or not other:isAlive() then return end
@@ -25,6 +40,8 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 	if spell == nil then return end
 
 	local dead = not unit:isAlive()
+	local key = spell:getJsonKey()
+	local beforeCount, beforeTurns = curseState(other, key)
 
 	if not dead then
 		if not server:rollAbility(battle, unit, self.val or 0) then return end
@@ -35,12 +52,9 @@ function Script:onAfterAttacked(server, battle, unit, other, payload)
 		server:applySpellEffects(battle, unit, spell, { other }, LEVEL, DURATION, false)
 	end
 
-	local key = spell:getJsonKey()
-	local cursed = other:getBonuses({ sourceType = ENUM.BonusSource.spellEffect }):filter(function(b)
-		local source = LIBRARY:getSpellByName(b:getSourceID())
-		return source ~= nil and source:getJsonKey() == key
-	end)
-	if cursed:size() == 0 then return end
+	local afterCount, afterTurns = curseState(other, key)
+	if afterCount == 0 then return end
+	if beforeCount > 0 and afterTurns <= beforeTurns then return end
 
 	if dead then
 		server:showBattleAnimation(battle, { { unit = other } }, ANIMATION, SOUND, 1.0, true)
