@@ -35,6 +35,12 @@
 				"type" : "KING",
 				"val" : 0
 			},
+			"smokeBody" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 25,
+				"description" : "{Smoke Body}\nTakes 25% less melee damage"
+			},
 			"diseaseCry" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.disease",

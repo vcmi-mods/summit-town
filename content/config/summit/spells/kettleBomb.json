@@ -1,0 +1,44 @@
+{
+	"summitKettleBomb" : {
+		"type" : "ability",
+		"targetType" : "LOCATION",
+		"name" : "Kettle Bomb",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"hit" : [
+				"C09SPF3"
+			]
+		},
+		"sounds" : {
+			"cast" : "LANDKILL"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "",
+				"power" : 0,
+				"cost" : 0
+			},
+			"none" : {
+				"range" : "0-1",
+				"battleEffects" : {
+					"damage" : {
+						"type" : "core:damage"
+					}
+				}
+			},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"damage" : true,
+			"negative" : true,
+			"nonMagical" : true,
+			"special" : true
+		}
+	}
+}

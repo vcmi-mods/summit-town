@@ -5,12 +5,23 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.3.3",
+	"version" : "0.4.0",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.4.0" : [
+			"New puzzle map (Obelisk map)",
+			"Karasu Tengu / Daitengu: new ability Mountain Gale: 20% / 100% chance to knock the melee target back 1 hex, no retaliation (replaces the Daitengu's Weakness); Lookout now shown",
+			"Hero Nagahide: new specialty Kettle Bomb: Ballista bolts also deal 50% damage to adjacent units, allies too",
+			"Nue / Black Cloud Nue: new ability Smoke Body: -25% melee damage taken; the Nue no longer lowers enemy morale",
+			"Commander Zenko: red kimono, to tell it from the Tenko",
+			"Oni / Rasetsu: feet no longer slide when attacking",
+			"Fox Shaman / Tenko: turn no longer plays twice; faster walk",
+			"Phantom Cat / Nekomata: shorter Tatarime text; no log when the Curse is not renewed",
+			"Town screen: cleaner Tavern / Fort edges"
+		],
 		"0.3.3" : [
 			"Japanese translation"
 		],
@@ -116,7 +127,11 @@
 		"config/summit/dwellings.json"
 	],
 	"spells" : [
-		"config/summit/spells/moat.json"
+		"config/summit/spells/moat.json",
+		"config/summit/spells/kettleBomb.json"
+	],
+	"bonuses" : [
+		"config/summit/bonuses.json"
 	],
 	"scripts" : [
 		"config/summit/scripts.json"
