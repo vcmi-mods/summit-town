@@ -5,12 +5,15 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.4.0",
+	"version" : "0.4.1",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.4.1" : [
+			"Town screen: Village Hall mirrored"
+		],
 		"0.4.0" : [
 			"New puzzle map (Obelisk map)",
 			"Karasu Tengu / Daitengu: new ability Mountain Gale: 20% / 100% chance to knock the melee target back 1 hex, no retaliation (replaces the Daitengu's Weakness); Lookout now shown",
