@@ -27,17 +27,7 @@
 				"range" : "0",
 				"battleEffects" : {
 					"binding" : {
-						"type" : "core:timed",
-						"battleLogSingular" : "@core.genrltxt.560",
-						"battleLogPlural" : "@core.genrltxt.560",
-						"bonus" : {
-							"bindEffect" : {
-								"val" : 0,
-								"type" : "BIND_EFFECT",
-								"duration" : "PERMANENT",
-								"addInfo" : -1
-							}
-						}
+						"type" : "summitSilkBind"
 					}
 				}
 			},

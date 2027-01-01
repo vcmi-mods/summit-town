@@ -98,8 +98,8 @@
 						"rounds" : 3,
 						"steps" : 3,
 						"keepTurns" : 2,
-						"triggerAbility" : "summit-town.kitsunebi:summitKitsunebiTrigger",
-						"wanderScript" : "summit-town.kitsunebi:summitKitsunebiWander",
+						"triggerAbility" : "summit-town:summitKitsunebiTrigger",
+						"wanderScript" : "summit-town:summitKitsunebiWander",
 						"damagePerPower" : 10,
 						"damageByLevel" : [
 							10,

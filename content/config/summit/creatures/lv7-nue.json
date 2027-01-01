@@ -66,7 +66,7 @@
 			}
 		},
 		"sound" : {
-			"attack" : "TBRDATTK.wav",
+			"attack" : "FIRBDFND.wav",
 			"defend" : "TBRDDFND.wav",
 			"killed" : "TBRDKILL.wav",
 			"move" : "TBRDMOVE.wav",

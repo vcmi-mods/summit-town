@@ -5,12 +5,21 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.5.1",
+	"version" : "0.6.0",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.6.0" : [
+			"New commander: the Tanuki Strategist (Inugami Gyobu), who holds a war fan, shoots enchanted leaves and casts Slow. It replaces Zenko",
+			"Hero Masamura: new specialty Crimson Will (more melee damage while outnumbered)",
+			"Shrine Maiden, Kaze no Miko: gohei streamers sway",
+			"Oni, Rasetsu: club held lower",
+			"Fox Shaman, Tenko: hover animation fixed",
+			"Hero Katsuragi: Silk Bindings no longer wear off at once",
+			"Echo and Kitsunebi submods merged into the town"
+		],
 		"0.5.1" : [
 			"Siege screen touched up: the top arrow tower no longer stands on walkable hexes, and banners hide the archers' tails",
 			"Town screen: Black Cloud Summit, Waterfall of Trials, Nekomata Pagoda, Abandoned Temple and Marketplace are animated (Black Cloud Summit and Waterfall of Trials by Kongsuni)",
@@ -115,7 +124,8 @@
 		"config/summit/creatures/lv6Up-rasetsu.json",
 		"config/summit/creatures/lv7-nue.json",
 		"config/summit/creatures/lv7Up-blackCloudNue.json",
-		"config/summit/creatures/zenko.json"
+		"config/summit/creatures/zenko.json",
+		"config/summit/creatures/gyobu.json"
 	],
 	"heroClasses" : [
 		"config/summit/classes/taisho.json",
@@ -150,7 +160,8 @@
 		"config/summit/spells/mountainGale.json",
 		"config/summit/spells/tsuchigumo.json",
 		"config/summit/spells/spiritAway.json",
-		"config/summit/spells/silkBind.json"
+		"config/summit/spells/silkBind.json",
+		"config/summit/spells/kitsunebi.json"
 	],
 	"bonuses" : [
 		"config/summit/bonuses.json"

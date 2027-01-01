@@ -84,10 +84,182 @@
 			"additionalProperties" : false
 		}
 	},
+	"summitSilkBind" : {
+		"implements" : "spellEffect",
+		"script" : "spells/summitSilkBind",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"summitKitsunebiFires" : {
+		"implements" : "spellEffect",
+		"script" : "spells/summitKitsunebiFires",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"patchCount" : {
+					"type" : "number",
+					"description" : "how many fox fires are placed"
+				},
+				"maxFires" : {
+					"type" : "number",
+					"description" : "most fox fires of this spell that can burn at once; a cast places only as many as there is room for"
+				},
+				"rounds" : {
+					"type" : "number",
+					"description" : "how many rounds the fires keep drifting"
+				},
+				"steps" : {
+					"type" : "number",
+					"description" : "how many hexes each fire drifts at the start of a round"
+				},
+				"keepTurns" : {
+					"type" : "number",
+					"description" : "turnsRemaining given to a fire each time it is placed; must be 2 or more so it survives until the next round start"
+				},
+				"triggerAbility" : {
+					"type" : "string",
+					"description" : "spell cast on a unit that enters a fire"
+				},
+				"wanderScript" : {
+					"type" : "string",
+					"description" : "battle event script that moves the fires"
+				},
+				"damagePerPower" : {
+					"type" : "number",
+					"description" : "damage per point of spell power when a drifting fire reaches an enemy"
+				},
+				"damageByLevel" : {
+					"type" : "array",
+					"items" : {
+						"type" : "number"
+					},
+					"description" : "extra damage at mastery none / basic / advanced / expert"
+				},
+				"animation" : {
+					"type" : "string"
+				},
+				"appearAnimation" : {
+					"type" : "string"
+				},
+				"appearSound" : {
+					"type" : "string"
+				},
+				"burstAnimation" : {
+					"type" : "string",
+					"description" : "played on a stack a drifting fire reaches"
+				},
+				"burstSound" : {
+					"type" : "string"
+				}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"summitKitsunebiWander" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/summitKitsunebiWander",
+		"patches" : [],
+		"priority" : 0,
+		"description" : "",
+		"schema" : {
+			"properties" : {
+				"spellKey" : {
+					"type" : "string"
+				},
+				"castId" : {
+					"type" : "number",
+					"description" : "names the cast; matches the value of the SUMMIT_KITSUNEBI_FIRES marker while its fires burn"
+				},
+				"rawDamage" : {
+					"type" : "number"
+				},
+				"power" : {
+					"type" : "number"
+				},
+				"level" : {
+					"type" : "number"
+				},
+				"attackerSide" : {
+					"type" : "boolean"
+				},
+				"steps" : {
+					"type" : "number"
+				},
+				"keepTurns" : {
+					"type" : "number"
+				},
+				"trigger" : {
+					"type" : "string"
+				},
+				"animation" : {
+					"type" : "string"
+				},
+				"appearAnimation" : {
+					"type" : "string"
+				},
+				"appearSound" : {
+					"type" : "string"
+				},
+				"burstAnimation" : {
+					"type" : "string",
+					"description" : "played on a stack a drifting fire reaches"
+				},
+				"burstSound" : {
+					"type" : "string"
+				}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"summitHibikiEcho" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/summitHibikiEcho",
+		"patches" : [],
+		"priority" : 0,
+		"description" : "",
+		"schema" : {
+			"properties" : {
+				"foe" : {
+					"type" : "boolean",
+					"description" : "true on the enemy stacks: echoes harmful spells to an adjacent enemy instead of beneficial spells to the nearest ally"
+				}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"core:timed" : {
+		"patches" : {
+			"appendItems" : [
+				"patches/summitHibikiEchoMass"
+			]
+		}
+	},
+	"summitCrimsonWill" : {
+		"implements" : "battleEvent",
+		"script" : "battleEvent/summitCrimsonWill",
+		"patches" : [],
+		"priority" : 0,
+		"description" : "",
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		}
+	},
 	"core:damageCalculator" : {
 		"patches" : {
 			"appendItems" : [
-				"damage/summitKettleBomb"
+				"damage/summitKettleBomb",
+				"damage/summitCrimsonWill"
 			]
 		}
 	}

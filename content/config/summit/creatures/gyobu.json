@@ -1,0 +1,104 @@
+{
+	"gyobu" : {
+		"name" : {
+			"singular" : "Tanuki Strategist",
+			"plural" : "Tanuki Strategists"
+		},
+		"faction" : "summit",
+		"level" : 0,
+		"special" : true,
+		"cost" : {
+			"gold" : 140
+		},
+		"growth" : 9,
+		"hasDoubleWeek" : false,
+		"advMapAmount" : {
+			"min" : 16,
+			"max" : 25
+		},
+		"aiValue" : 156,
+		"fightValue" : 130,
+		"hitPoints" : 40,
+		"attack" : 5,
+		"defense" : 5,
+		"damage" : {
+			"min" : 6,
+			"max" : 12
+		},
+		"speed" : 4,
+		"shots" : 24,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"magicResistance" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "any",
+				"val" : 5
+			},
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"enchant" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 1
+			},
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
+			},
+			"canCast" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.slow",
+				"val" : 1
+			},
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
+			}
+		},
+		"graphics" : {
+			"animation" : "summit/battle/CGYOBU.def",
+			"map" : "summit/map/gyobu.def",
+			"iconSmall" : "summit/iconsSmall/gyobu.png",
+			"iconLarge" : "summit/iconsBig/gyobu.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.2,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"missile" : {
+				"projectile" : "summit/battle/PGYOBU.def",
+				"attackClimaxFrame" : 5,
+				"offset" : {
+					"upperX" : 24,
+					"upperY" : -84,
+					"middleX" : 41,
+					"middleY" : -73,
+					"lowerX" : 47,
+					"lowerY" : -50
+				},
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				]
+			}
+		},
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "MONKSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
+		}
+	}
+}

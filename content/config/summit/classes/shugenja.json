@@ -1,7 +1,7 @@
 {
 	"shugenja" : {
 		"name" : "Shugenja",
-		"commander" : "zenko",
+		"commander" : "gyobu",
 		"animation" : {
 			"battle" : {
 				"female" : "summit/battle/CHSHUGF",

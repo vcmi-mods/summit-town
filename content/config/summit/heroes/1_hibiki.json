@@ -6,14 +6,14 @@
 			"name" : "Hibiki",
 			"biography" : "Hibiki is a yamabiko, the voice that answers from the far side of the valleys of the Summit. She is older than she looks and younger than she acts, and she laughs at everything, especially at mages who waste their strength on clumsy spells. When a spell is cast near her, she catches its words and sends them back from the cliffs, so that every incantation is carried by its own echo and costs its caster less. Travellers lost in the mist who call out politely hear her laughing answer from the right path, and are said never to lose their way.",
 			"specialty" : {
-				"description" : "Reduces cost of spells during combat by 2.",
-				"tooltip" : "-2 Spell Cost bonus",
-				"name" : "-2 Spell Cost"
+				"name" : "Echo",
+				"tooltip" : "Echo",
+				"description" : "When Hibiki casts a spell on a single stack, it echoes one mastery level lower and for as long as the original: a beneficial spell also reaches the nearest allied stack, and a harmful spell that deals no damage also reaches one enemy stack next to the target (not Hypnotize or Berserk). Her mass spells last 1 round longer."
 			}
 		},
 		"images" : {
-			"specialtySmall" : "summit/heroes/hibiki/spec-small.png",
-			"specialtyLarge" : "summit/heroes/hibiki/spec-large.png",
+			"specialtySmall" : "summit/heroes/hibiki-echo/spec-small.png",
+			"specialtyLarge" : "summit/heroes/hibiki-echo/spec-large.png",
 			"large" : "summit/heroes/hibiki/portrait-large.png",
 			"small" : "summit/heroes/hibiki/portrait-small.png"
 		},
@@ -49,9 +49,28 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"reduceSpellCost" : {
-					"type" : "CHANGES_SPELL_COST_FOR_ALLY",
-					"val" : 2
+				"resoundingBlessing" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "summitHibikiEcho",
+					"val" : 1
+				},
+				"resoundingCurse" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "summitHibikiEcho",
+					"val" : 1,
+					"addInfo" : {
+						"foe" : true
+					},
+					"propagator" : "BATTLE_WIDE",
+					"propagationUpdater" : "BONUS_OWNER_UPDATER",
+					"limiters" : [
+						"OPPOSITE_SIDE"
+					],
+					"hidden" : true
+				},
+				"resoundingMass" : {
+					"type" : "SUMMIT_HIBIKI_ECHO",
+					"val" : 1
 				}
 			}
 		}

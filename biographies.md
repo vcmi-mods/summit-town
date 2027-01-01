@@ -6,11 +6,11 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Masamura — a red-armored general (inspired by Sanada Yukimura)
 
-*Specialty: Blood frenzy*
+*Specialty: Crimson Will / 赤備えの意地*
 
-**Specialty (EN):** At the beginning of combat, all units commanded by the hero gain bloodlust for 2 turns.
+**Specialty (EN):** At the beginning of combat, all units commanded by the hero gain bloodlust for 2 turns. While the army has less total health left than the enemy, its units deal 1% more melee damage per hero level (up to 20%).
 
-**Specialty (JA):** 戦闘の始めに、指揮下にある全ての部隊に2ラウンドの間「ストレングス」がかかる。
+**Specialty (JA):** 戦闘の始めに、指揮下にある全ての部隊に2ラウンドの間「ストレングス」がかかる。自軍の残りの体力の合計が敵より少ない間、部隊の近接ダメージがヒーローのレベルごとに1%上がる（最大20%）。
 
 **EN:** Masamura of the Sanada clan spent fourteen years in exile at the foot of Mt. Kudo, a forgotten hostage of a losing war. When the last great siege came, he built a crimson earthwork fort before the castle walls and threw back wave after wave of attackers. In the final battle he led his red-armored riders straight through the enemy lines to the commander's banner, and even his foes called him the finest warrior in the land. The yokai of the Summit say that such a spirit does not die, it only climbs the mountain.
 
@@ -18,7 +18,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Ayame — a princess of a northern clan (inspired by Anan-hime)
 
-*Specialty: Unopened Gate*
+*Specialty: Unopened Gate / 開かずの門*
 
 **Specialty (EN):** The whole army is immune to mind spells. Lion Dogs and Komainu also get +10% Defense for every level (rounded up), take 30% less damage from ranged attacks, and have a 20% chance to resist any spell.
 
@@ -30,7 +30,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Nagahide — a scheming tea master (inspired by Matsunaga Hisahide)
 
-*Specialty: Kettle Bomb*
+*Specialty: Kettle Bomb / 茶釜爆弾*
 
 **Specialty (EN):** Increases the Attack and Defense skills of any Ballista by 30% for every 5 levels (rounded up). Its bolts explode on impact: units next to the target, allies included, take 50% of the damage.
 
@@ -42,7 +42,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Tane — a musketeer captain (inspired by Ikeda Sen)
 
-*Specialty: Musket Corps*
+*Specialty: Musket Corps / 鉄砲隊*
 
 **Specialty (EN):** Shooting creatures in the hero's army suffer no range penalty and deal 1% more ranged damage for every 2 hero levels (rounded up).
 
@@ -54,7 +54,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Tsunehira — a lord of the golden north (inspired by Fujiwara no Hidehira)
 
-*Specialty: Armorer*
+*Specialty: Armorer / 防御*
 
 **Specialty (EN):** Receives a 5% per level bonus to Armorer skill percentage.
 
@@ -66,7 +66,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Hayate — Kamaitachi
 
-*Specialty: Wings of the Gale*
+*Specialty: Wings of the Gale / 疾風の翼*
 
 **Specialty (EN):** Flying creatures in the hero's army get +1 Speed and deal 1% more melee damage for every 2 hero levels (rounded up).
 
@@ -78,7 +78,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Ibaraki — Ibaraki-doji
 
-*Specialty: Offense*
+*Specialty: Offense / 攻撃*
 
 **Specialty (EN):** Receives a 5% per level bonus to Offense skill percentage.
 
@@ -90,7 +90,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Okuri — Okuri-inu
 
-*Specialty: Logistics*
+*Specialty: Logistics / 先導*
 
 **Specialty (EN):** Receives a 5% per level bonus to Logistics skill percentage.
 
@@ -102,7 +102,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Otama — a nekomata
 
-*Specialty: Phantom Cats*
+*Specialty: Phantom Cats / 化け猫*
 
 **Specialty (EN):** Increases the Speed of any Phantom Cats or Nekomata by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up).
 
@@ -116,7 +116,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Katsuragi — Tsuchigumo
 
-*Specialty: Silk Bindings*
+*Specialty: Silk Bindings / 糸の縛め*
 
 **Specialty (EN):** Increases the Health of all units in the army by 1, plus 1 for every 6 levels. Their melee attacks have a 30% chance to bind the target.
 
@@ -128,7 +128,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Kazane — a leader of wandering shrine maidens (inspired by Mochizuki Chiyome)
 
-*Specialty: Shrine Maidens*
+*Specialty: Shrine Maidens / 巫女*
 
 **Specialty (EN):** Increases the Speed of any Shrine Maidens or Kaze no Miko by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).
 
@@ -140,7 +140,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Genkuu — a karasu tengu
 
-*Specialty: Karasu Tengu*
+*Specialty: Karasu Tengu / 烏天狗*
 
 **Specialty (EN):** Increases the Speed of any Karasu Tengu or Daitengu by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).
 
@@ -152,7 +152,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Kokuri — a kitsune healer
 
-*Specialty: Fox Shamans*
+*Specialty: Fox Shamans / 白狐*
 
 **Specialty (EN):** Increases the Speed of any Fox Shamans or Tenko by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).
 
@@ -164,7 +164,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Kuroha — a karasu tengu
 
-*Specialty: Intelligence*
+*Specialty: Intelligence / 知性*
 
 **Specialty (EN):** Receives a 5% per level bonus to Intelligence skill percentage.
 
@@ -176,11 +176,11 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Hibiki — a yamabiko, the mountain echo
 
-*Specialty: -2 Spell Cost*
+*Specialty: Echo / こだま*
 
-**Specialty (EN):** Reduces cost of spells during combat by 2.
+**Specialty (EN):** When Hibiki casts a spell on a single stack, it echoes one mastery level lower and for as long as the original: a beneficial spell also reaches the nearest allied stack, and a harmful spell that deals no damage also reaches one enemy stack next to the target (not Hypnotize or Berserk). Her mass spells last 1 round longer.
 
-**Specialty (JA):** 戦闘中の呪文の消費ポイントが2ポイント減る。
+**Specialty (JA):** 響が1つの部隊に呪文をかけると、その呪文が1段階低い熟練度で、元と同じ時間だけこだまする。有益な呪文は最も近い味方の部隊にも、ダメージを与えない有害な呪文は目標に隣接する敵部隊1つにもかかる（「コントロール」と「ベルセルク」を除く）。また、響の全体呪文は持続時間が1ラウンド延びる。
 
 **With the optional submod "Summit Town: Echo" (EN):** Echo — When Hibiki casts a spell on a single stack, it echoes one mastery level lower and for as long as the original: a beneficial spell also reaches the nearest allied stack, and a harmful spell that deals no damage also reaches one enemy stack next to the target (not Hypnotize or Berserk). Her mass spells last 1 round longer.
 
@@ -192,11 +192,11 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Riko — a kitsune priestess
 
-*Specialty: Blind*
+*Specialty: Fox's Guidance / 狐の導き*
 
-**Specialty (EN):** Increases the duration of Blind by 1 round for every 4 hero levels.
+**Specialty (EN):** When Riko casts Kitsunebi, one more fox fire appears, and every fire drifts 1 more hex each round.
 
-**Specialty (JA):** 勇者のレベル4つごとに「ブラインド」の持続時間が1ラウンド延びる。
+**Specialty (JA):** 璃狐が「狐火」を唱えると、狐火が1つ多く現れ、どの狐火も毎ラウンド1ヘクス多く漂う。
 
 **With the optional submod "Summit Town: Kitsunebi spell" (EN):** Fox's Guidance — When Riko casts Kitsunebi, one more fox fire appears, and every fire drifts 1 more hex each round.
 
@@ -208,7 +208,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Sayuki — a yama-onna
 
-*Specialty: Stone Skin*
+*Specialty: Stone Skin / ストーンスキン*
 
 **Specialty (EN):** Casts Stone Skin with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.
 
@@ -220,7 +220,7 @@ The English text is the in-game biography of each hero. The Japanese text is a r
 
 ### Shippou-Gyoja — a wandering illusionist (inspired by Kashin Koji)
 
-*Specialty: Hypnotize*
+*Specialty: Hypnotize / コントロール*
 
 **Specialty (EN):** Casts Hypnotize with maximum health threshold increased by 10% for every N hero levels, where N is the level of the targeted creature.
 

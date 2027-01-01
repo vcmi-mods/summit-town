@@ -4,5 +4,20 @@
 	},
 	"SUMMIT_KETTLE_BOMB" : {
 		"hidden" : true
+	},
+	"SUMMIT_CRIMSON_WILL" : {
+		"hidden" : true
+	},
+	"SUMMIT_CRIMSON_WILL_ACTIVE" : {
+		"graphics" : {
+			"icon" : "summit/abilities/crimsonWill"
+		},
+		"description" : "{Crimson Will}\nThe army has less health left than the enemy: melee damage +${val}%."
+	},
+	"SUMMIT_HIBIKI_ECHO" : {
+		"hidden" : true
+	},
+	"SUMMIT_KITSUNEBI_FIRES" : {
+		"hidden" : true
 	}
 }

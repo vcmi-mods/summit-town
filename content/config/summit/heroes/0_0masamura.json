@@ -6,9 +6,9 @@
 			"name" : "Masamura",
 			"biography" : "Masamura of the Sanada clan spent fourteen years in exile at the foot of Mt. Kudo, a forgotten hostage of a losing war. When the last great siege came, he built a crimson earthwork fort before the castle walls and threw back wave after wave of attackers. In the final battle he led his red-armored riders straight through the enemy lines to the commander's banner, and even his foes called him the finest warrior in the land. The yokai of the Summit say that such a spirit does not die, it only climbs the mountain.",
 			"specialty" : {
-				"description" : "At the beginning of combat, all units commanded by the hero gain bloodlust for 2 turns.",
-				"tooltip" : "Combat Bonus: Blood frenzy",
-				"name" : "Blood frenzy"
+				"description" : "At the beginning of combat, all units commanded by the hero gain bloodlust for 2 turns. While the army has less total health left than the enemy, its units deal 1% more melee damage per hero level (up to 20%).",
+				"tooltip" : "Combat Bonus: Crimson Will",
+				"name" : "Crimson Will"
 			}
 		},
 		"images" : {
@@ -51,6 +51,21 @@
 					"type" : "OPENING_BATTLE_SPELL",
 					"val" : 2,
 					"valueType" : "BASE_NUMBER"
+				},
+				"crimsonWillTrigger" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "summitCrimsonWill",
+					"val" : 1,
+					"hidden" : true
+				},
+				"crimsonWill" : {
+					"type" : "SUMMIT_CRIMSON_WILL",
+					"valueType" : "BASE_NUMBER",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 20,
+						"stepSize" : 1
+					}
 				}
 			}
 		}

@@ -1,7 +1,7 @@
 {
 	"taisho" : {
 		"name" : "Taisho",
-		"commander" : "zenko",
+		"commander" : "gyobu",
 		"animation" : {
 			"battle" : {
 				"female" : "summit/battle/CHTAISF",

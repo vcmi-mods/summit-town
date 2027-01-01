@@ -6,19 +6,19 @@
 			"name" : "Riko",
 			"biography" : "Riko is a white fox priestess of the Thousand Torii whose painted face never changes expression; no pilgrim has ever seen her smile, frown or blink in surprise. Her fox-fire burns with a light so pure that it blinds those who stare into it, and she uses it to lead pilgrims and to bewilder enemies alike. She speaks rarely, and only in riddles. The foxes say she once outwitted a god, and that the god has not stopped laughing since.",
 			"specialty" : {
-				"description" : "Increases the duration of Blind by 1 round for every 4 hero levels.",
-				"tooltip" : "Spell Bonus: Blind",
-				"name" : "Blind"
+				"name" : "Fox's Guidance",
+				"tooltip" : "Fox's Guidance",
+				"description" : "When Riko casts Kitsunebi, one more fox fire appears, and every fire drifts 1 more hex each round."
 			}
 		},
 		"images" : {
-			"specialtySmall" : "summit/heroes/riko/spec-small.png",
-			"specialtyLarge" : "summit/heroes/riko/spec-large.png",
+			"specialtySmall" : "summit/heroes/riko-kitsunebi/spec-small.png",
+			"specialtyLarge" : "summit/heroes/riko-kitsunebi/spec-large.png",
 			"large" : "summit/heroes/riko/portrait-large.png",
 			"small" : "summit/heroes/riko/portrait-small.png"
 		},
 		"spellbook" : [
-			"blind"
+			"summitKitsunebi"
 		],
 		"army" : [
 			{
@@ -49,14 +49,10 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"blindDuration" : {
-					"subtype" : "spell.blind",
+				"foxGuidance" : {
 					"type" : "SPELL_DURATION",
-					"updater" : {
-						"type" : "GROWS_WITH_LEVEL",
-						"valPer20" : 20,
-						"stepSize" : 4
-					}
+					"subtype" : "spell.summitKitsunebi",
+					"val" : 1
 				}
 			}
 		}
